@@ -1077,7 +1077,7 @@ open class CameraActivity : AppCompatActivity() {
                     Quality.SD -> R.drawable.ic_video_quality_sd
                     Quality.HD -> R.drawable.ic_video_quality_hd
                     Quality.FHD -> R.drawable.ic_video_quality_hd
-                    Quality.UHD -> R.drawable.ic_video_quality_uhd
+                    Quality.UHD -> R.drawable.ic_video_quality_hd
                     else -> throw Exception("Unknown video quality $it")
                 },
                 0,
